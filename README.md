@@ -6,6 +6,21 @@ A responsive real-time **Crowd Management System** web application built with Re
 
 ---
 
+## Screenshots
+
+### 1. Login
+![Login Screen](docs/screenshots/login.png)
+
+### 2. Overview Dashboard
+![Overview Dashboard — KPIs and Live Occupancy](docs/screenshots/overview.png)
+
+![Overview Dashboard — Demographics](docs/screenshots/overview-demographics.png)
+
+### 3. Crowd Entries
+![Crowd Entries Table](docs/screenshots/entries.png)
+
+---
+
 ## Tech Stack
 
 - **Framework:** React 19 + Vite 6
